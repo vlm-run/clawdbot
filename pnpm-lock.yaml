@@ -6,6 +6,7 @@ settings:
 
 overrides:
   '@sinclair/typebox': 0.34.47
+  axios: 1.13.2
   hono: 4.11.4
   tar: 7.5.4
 
